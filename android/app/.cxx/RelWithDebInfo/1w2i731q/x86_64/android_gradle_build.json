@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/samijan/src/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/samijan/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/samijan/Desktop/developement/flutter/AntonX-products/noca-mobile-app/android/app/.cxx/RelWithDebInfo/1w2i731q/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/samijan/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/samijan/Desktop/developement/flutter/AntonX-products/noca-mobile-app/android/app/.cxx/RelWithDebInfo/1w2i731q/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/samijan/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/samijan/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

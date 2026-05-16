@@ -1,0 +1,2 @@
+/Users/samijan/Desktop/developement/flutter/AntonX-products/noca-mobile-app/android/app/.cxx/RelWithDebInfo/75k2z6y2/x86/CMakeFiles/edit_cache.dir
+/Users/samijan/Desktop/developement/flutter/AntonX-products/noca-mobile-app/android/app/.cxx/RelWithDebInfo/75k2z6y2/x86/CMakeFiles/rebuild_cache.dir

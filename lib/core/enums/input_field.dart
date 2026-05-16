@@ -1,0 +1,4 @@
+enum Field {
+  email,
+  number,
+}

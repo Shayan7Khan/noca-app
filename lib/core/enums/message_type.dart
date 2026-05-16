@@ -1,0 +1,1 @@
+enum MessageType { source, destination }

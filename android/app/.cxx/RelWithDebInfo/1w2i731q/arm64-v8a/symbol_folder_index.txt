@@ -1,0 +1,1 @@
+/Users/samijan/Desktop/developement/flutter/AntonX-products/noca-mobile-app/build/app/intermediates/cxx/RelWithDebInfo/1w2i731q/obj/arm64-v8a
